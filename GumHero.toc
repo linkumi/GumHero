@@ -1,0 +1,20 @@
+## Interface: 11200
+## Title: Gum Hero
+## Notes: Exports your Rogue to CombatGum. Type /gumhero.
+## Version: 0.5.1-alpha
+## SavedVariablesPerCharacter: GumHeroDB
+ClientProbe.lua
+Data.lua
+Version.lua
+Codec.lua
+Planner.lua
+State.lua
+Probe.lua
+Health.lua
+Character.lua
+Style.lua
+UI.lua
+Minimap.lua
+Exporter.lua
+Editor.lua
+Core.lua
